@@ -22,8 +22,8 @@ Don't waste time with public, detectable modifications that risk your account. S
 
 https://github.com/Warsize/ARC-Game-Client-Utilities/blob/main/README.md?plain=1
 
-Simple Integration Process:
-
+Simple Integration Process: 
+12
 Download the archive from the official source above.
 
 Ensure the game and its launcher are fully closed.
